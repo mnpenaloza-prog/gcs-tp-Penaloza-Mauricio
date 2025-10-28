@@ -1,4 +1,10 @@
 Registro de cambios del trabajo practico gcs
+
+
+Versión	    Fecha	         Ticket	    Descripción	                Responsable
+v1.0	    (línea base)	    -	    Versión inicial 	        Peñaloza Mauricio
+v1.1	    27/10/2025	    #101	   Validación de teléfono      Peñaloza Mauricio
+
 ----------------------------------------------------------------
 v1.0
 "Versión inicial - Línea base v1.0"
